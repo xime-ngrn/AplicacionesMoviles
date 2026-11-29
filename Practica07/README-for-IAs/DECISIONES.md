@@ -15,3 +15,5 @@
 | D-11 | App en **español (es-MX)** con `flutter_localizations` | Sólo inglés | Usuarios del grupo; README en ES/EN y PR en inglés como pide el PDF |
 | D-12 | Repositorio **AplicacionesMoviles** (público) con carpeta `Practica07/` y CI filtrado por ruta | Repo nuevo | Mantiene el historial de las prácticas anteriores y la liga ya conocida |
 | D-13 | Paquete `mx.ipn.escom.avisos_escom` (Android) / `mx.ipn.escom.avisosEscom` (iOS) | `com.example…` | Los ID quedan registrados en Firebase; `com.example` no debe usarse |
+| D-14 | **Ruleset en `main`**: PR, 1 aprobación, check de CI, sin borrado ni *force push* y sin excepciones | Push directo a `main` | El PDF pide que cada entrega entre por PR, con revisión de otra persona y CI en verde; el autor no aprueba su propio PR |
+| D-15 | **Sprints de un día** del 30 nov al 3 dic | Un Sprint de una semana | La entrega es el 3 de diciembre; un objetivo diario permite revisar el incremento y ajustar cada día |

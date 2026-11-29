@@ -1,36 +1,80 @@
 # Scrum: Práctica 07
 
-El backlog vive en **GitHub Projects**. Este archivo guarda el registro del Sprint y el texto de las historias para crearlas como issues. Los puntos son estimación relativa (1, 2, 3, 5, 8): **no son horas ni calificación individual**.
+El backlog vive en [GitHub Projects](https://github.com/users/xime-ngrn/projects/1). Este archivo guarda el registro de cada Sprint y el texto de las historias (issues #2–#16). Los puntos son estimación relativa (1, 2, 3, 5, 8): **no son horas ni calificación individual**.
 
-## Sprint 1 (27 nov – 29 nov 2026)
+A partir del 30 de noviembre los Sprints duran **un día** para alcanzar la entrega del 3 de diciembre.
+
+## Sprint 1 (27 – 29 nov 2026) · cerrado
 
 **Objetivo del Sprint:** Inicializar el repositorio, configurar temas, permisos de aplicación y configuración inicial del repositorio para su uso con SCRUM.
 
-**Trabajo seleccionado:** HU-11 a HU-12.
+**Trabajo seleccionado:** HU-11 (#12), HU-12 (#13) y configuración del backlog, Sprints y protección de `main` (#17).
 
-**Revisión del incremento:** El proyecto, inicialmente de la [Práctica 02](Practica02/README.md), queda listo y configurado para su re-implementación y mejora, correspondiente a los objetivos de la [Prática 07](Practica07/README.md).
+**Revisión del incremento:** El proyecto, inicialmente de la [Práctica 02](../../Practica02/README.md), queda listo y configurado para su re-implementación y mejora, correspondiente a los objetivos de la [Práctica 07](../README.md). El incremento de HU-11 y HU-12 entró directo a `main` en `879dfe1`, antes de que existiera la protección; la configuración de GitHub (#17) entra por el primer PR revisado y, desde el Sprint 2, todo entra por PR.
 
 **Retrospectiva, una mejora:** La documentación debe ser completa y seguir de acuerdo a los requerimientos de las aplicaciones y el entorno disponible, tanto en Android como en iOS.
 
+## Sprint 2 (lunes 30 nov)
+
+**Objetivo del Sprint:** Una persona puede registrarse, iniciar, restaurar y cerrar sesión, recuperar su contraseña y editar su perfil en Firebase, y la administradora recibe su rol desde un entorno confiable.
+
+**Trabajo seleccionado:** HU-01 a HU-05 (#2–#6) · 13 puntos.
+
+**Revisión del incremento:** _al cierre_
+
+**Retrospectiva, una mejora:** _al cierre_
+
+## Sprint 3 (martes 1 dic)
+
+**Objetivo del Sprint:** Las reglas de Firestore y el backend rechazan los accesos indebidos con pruebas automáticas en CI, y cada cuenta registra su dispositivo para recibir notificaciones push.
+
+**Trabajo seleccionado:** HU-06, HU-07 y HU-13 (#7, #8, #14) · 13 puntos.
+
+**Revisión del incremento:** _al cierre_
+
+**Retrospectiva, una mejora:** _al cierre_
+
+## Sprint 4 (miércoles 2 dic)
+
+**Objetivo del Sprint:** La administradora envía avisos a uno, varios o todos desde la app y ve el resultado por destinatario; cada usuario consulta su bandeja sin conexión, en Android e iOS.
+
+**Trabajo seleccionado:** HU-08, HU-09, HU-10 y HU-14 (#9, #10, #11, #15) · 16 puntos.
+
+**Revisión del incremento:** _al cierre_
+
+**Retrospectiva, una mejora:** _al cierre_
+
+## Sprint 5 (jueves 3 dic)
+
+**Objetivo del Sprint:** La práctica queda entregada con documentación ES/EN, matriz de pruebas y evidencias de Android e iOS.
+
+**Trabajo seleccionado:** HU-15 (#16) y lo que quede pendiente · 3 puntos.
+
+**Revisión del incremento:** _al cierre_
+
+**Retrospectiva, una mejora:** _al cierre_
+
 ## Historias
 
-| ID | Historia | Prioridad | Puntos | Estado |
-|---|---|---|---|---|
-| HU-01 | Registro con correo y contraseña | Alta | 3 | ⬜ |
-| HU-02 | Iniciar, restaurar y cerrar sesión | Alta | 3 | ⬜ |
-| HU-03 | Recuperar contraseña | Media | 1 | ⬜ |
-| HU-04 | Ver y editar mi perfil | Alta | 3 | ⬜ |
-| HU-05 | Rol de administradora asignado desde un entorno confiable | Alta | 3 | ⬜ |
-| HU-06 | Reglas que rechazan autoasignación y acceso a otros perfiles | Alta | 5 | ⬜ |
-| HU-07 | Recibir notificaciones push en mi cuenta | Alta | 5 | ⬜ |
-| HU-08 | Enviar un aviso a uno, varios o todos | Alta | 5 | ⬜ |
-| HU-09 | Resultados por destinatario sin duplicados | Media | 3 | ⬜ |
-| HU-10 | Bandeja de avisos sin conexión y apertura desde la notificación | Alta | 3 | ⬜ |
-| HU-11 | Temas institucionales y controles accesibles | Media | 2 | ✅ |
-| HU-12 | Decidir si activo notificaciones sin que la app falle | Alta | 2 | ✅ |
-| HU-13 | CI con análisis, pruebas y reglas sin credenciales | Alta | 3 | ⬜ |
-| HU-14 | Ejecutar y documentar en iOS | Alta | 5 | ⬜ |
-| HU-15 | Documentación ES/EN, matriz y evidencias | Alta | 3 | ⬜ |
+| ID | Issue | Historia | Prioridad | Puntos | Sprint | Estado |
+|---|---|---|---|---|---|---|
+| HU-01 | #2 | Registro con correo y contraseña | Alta | 3 | 2 | ⬜ |
+| HU-02 | #3 | Iniciar, restaurar y cerrar sesión | Alta | 3 | 2 | ⬜ |
+| HU-03 | #4 | Recuperar contraseña | Media | 1 | 2 | ⬜ |
+| HU-04 | #5 | Ver y editar mi perfil | Alta | 3 | 2 | ⬜ |
+| HU-05 | #6 | Rol de administradora asignado desde un entorno confiable | Alta | 3 | 2 | ⬜ |
+| HU-06 | #7 | Reglas que rechazan autoasignación y acceso a otros perfiles | Alta | 5 | 3 | ⬜ |
+| HU-07 | #8 | Recibir notificaciones push en mi cuenta | Alta | 5 | 3 | ⬜ |
+| HU-08 | #9 | Enviar un aviso a uno, varios o todos | Alta | 5 | 4 | ⬜ |
+| HU-09 | #10 | Resultados por destinatario sin duplicados | Media | 3 | 4 | ⬜ |
+| HU-10 | #11 | Bandeja de avisos sin conexión y apertura desde la notificación | Alta | 3 | 4 | ⬜ |
+| HU-11 | #12 | Temas institucionales y controles accesibles | Media | 2 | 1 | ✅ |
+| HU-12 | #13 | Decidir si activo notificaciones sin que la app falle | Alta | 2 | 1 | ✅ |
+| HU-13 | #14 | CI con análisis, pruebas y reglas sin credenciales | Alta | 3 | 3 | ⬜ |
+| HU-14 | #15 | Ejecutar y documentar en iOS | Alta | 5 | 4 | ⬜ |
+| HU-15 | #16 | Documentación ES/EN, matriz y evidencias | Alta | 3 | 5 | ⬜ |
+
+Tarea fuera de historias: #17 Backlog config, Sprints y Main branch protection (Sprint 1, 2 puntos).
 
 ### Criterios de aceptación
 
