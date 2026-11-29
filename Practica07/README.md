@@ -56,7 +56,7 @@ Ampliar una aplicación con autenticación, perfiles, autorización de usuarios 
 
 | Paquete | Versión | Uso |
 |---|---|---|
-| `permission_handler` | 13.0.2 (android 14.1.1, apple 9.6.5) | Estado y solicitud del permiso de notificaciones |
+| `permission_handler` | 12.0.3 (android 13.0.1, apple 9.6.5) | Estado y solicitud del permiso de notificaciones |
 | `shared_preferences` | 2.5.6 | Tema y modo guardados en el dispositivo |
 | `flutter_localizations` | SDK | Textos de Material en español |
 
@@ -96,7 +96,6 @@ flutter test
 
     Practica07/
     ├── README.md              <- este archivo (ES/EN)
-    ├── PASOS.md               <- plan paso a paso
     ├── README-for-IAs/        <- arquitectura, decisiones, estado y limitaciones
     ├── docs/                  <- permisos, matriz de pruebas, Scrum, capturas
     └── app/                   <- app Flutter (Android + iOS)
@@ -136,17 +135,25 @@ La app maneja cancelación, rechazo, bloqueo, revocación desde Ajustes y recurs
 | Práctica 2 | Sistema de usuarios: registro, login, perfil, roles admin/user, CRUD del admin | Mismas funciones con Firebase Auth, Firestore y custom claims |
 | Práctica 2 / 5 | Backend Flask dockerizado | Backend confiable con Admin SDK para roles y envío de avisos |
 | Práctica 4 | Temas Guinda/Azul y ajustes guardados | `lib/app/tema.dart` y `lib/app/ajustes.dart` |
-| Nuevo | Notificaciones push, panel de envío, historial, reglas de seguridad, permisos | Pasos 4–10 |
+| Nuevo | Notificaciones push, panel de envío, historial, reglas de seguridad, permisos | HU-04 a HU-10 (Sprints 2–4) |
 
 ### Pruebas
 
 Matriz de pruebas en [docs/MATRIZ_PRUEBAS.md](docs/MATRIZ_PRUEBAS.md). 
 
+### Gestión del proyecto
+
+- **Backlog:** [GitHub Project "Práctica 07 · Avisos ESCOM"](https://github.com/users/xime-ngrn/projects/1) con historias de usuario (issues #2–#16), criterios de aceptación, prioridad, estimación relativa, estado e iteración. El registro de cada Sprint está en [docs/SCRUM.md](docs/SCRUM.md).
+- **Sprints de un día**, del 30 de noviembre al 3 de diciembre, para alcanzar la fecha de entrega. El Sprint 1 (27–29 nov) cubrió la configuración inicial.
+- **Flujo de trabajo:** una rama por propósito (`chore/…`, `feat/…`, `test/…`, `docs/…`) → PR con título y descripción en inglés (problema, cambio, forma de prueba, evidencia visual e issue vinculado) → CI → revisión de otra persona → integración.
+- **Protección de `main`:** un *ruleset* exige PR, una aprobación (se descarta si llegan cambios nuevos) y el check "Flutter analyze + test"; no permite borrar la rama ni hacer *force push*. El autor no puede aprobar su propio PR.
+- **CI:** [Practica07 CI](../.github/workflows/practica07.yml) corre `flutter analyze` y `flutter test` en cada PR que toca `Practica07/`, sin credenciales privadas.
+
 ### Uso de herramientas de IA
 
 | Herramienta | Tareas asistidas | Cómo se verificó |
 |---|---|---|
-| Claude Code (Claude Opus 5.5) | Configuración del entorno, código de temas y permisos, pruebas automáticas, borradores de la documentación y del plan | `flutter analyze`, `flutter test` (22 pruebas) |
+| Claude Code (Claude Opus 5.5) | Configuración del entorno, código de temas y permisos, pruebas automáticas, borradores de la documentación y del plan; backlog en GitHub Projects y protección de `main` con `gh` | `flutter analyze`, `flutter test` (22 pruebas), revisión del Project y del ruleset en GitHub |
 
 Errores detectados en lo generado y su corrección se registran en [README-for-IAs/ESTADO.md](README-for-IAs/ESTADO.md).
 
@@ -258,7 +265,6 @@ flutter test
 
     Practica07/
     ├── README.md              <- this file (ES/EN)
-    ├── PASOS.md               <- step-by-step plan (Spanish)
     ├── README-for-IAs/        <- architecture, decisions, status and limitations
     ├── docs/                  <- permissions, test matrix, Scrum, screenshots
     └── app/                   <- Flutter app (Android + iOS)
@@ -298,17 +304,25 @@ The app handles cancellation, denial, permanent blocking, revocation from Settin
 | Practice 2 | User system: sign-up, login, profile, admin/user roles, admin CRUD | Same features with Firebase Auth, Firestore and custom claims |
 | Practice 2 / 5 | Dockerized Flask backend | Trusted backend with the Admin SDK for roles and sending notices |
 | Practice 4 | Maroon/Blue themes and saved settings | `lib/app/tema.dart` and `lib/app/ajustes.dart` |
-| New | Push notifications, send panel, history, security rules, permissions | Steps 4–10 |
+| New | Push notifications, send panel, history, security rules, permissions | HU-04 to HU-10 (Sprints 2–4) |
 
 ### Tests
 
 Test matrix in [docs/MATRIZ_PRUEBAS.md](docs/MATRIZ_PRUEBAS.md).
 
+### Project management
+
+- **Backlog:** [GitHub Project "Práctica 07 · Avisos ESCOM"](https://github.com/users/xime-ngrn/projects/1) with user stories (issues #2–#16), acceptance criteria, priority, relative estimate, status and iteration. Each sprint is recorded in [docs/SCRUM.md](docs/SCRUM.md) (Spanish).
+- **One-day sprints** from November 30 to December 3 to meet the due date. Sprint 1 (Nov 27–29) covered the initial setup.
+- **Workflow:** one branch per purpose (`chore/…`, `feat/…`, `test/…`, `docs/…`) → PR with an English title and description (problem, change, how to test, visual evidence and linked issue) → CI → review by another person → merge.
+- **`main` protection:** a ruleset requires a PR, one approval (dismissed when new commits arrive) and the "Flutter analyze + test" check; deleting the branch and force pushes are blocked. Authors cannot approve their own PRs.
+- **CI:** [Practica07 CI](../.github/workflows/practica07.yml) runs `flutter analyze` and `flutter test` on every PR that touches `Practica07/`, without private credentials.
+
 ### Use of AI tools
 
 | Tool | Assisted tasks | How it was verified |
 |---|---|---|
-| Claude Code (Claude Opus 5.5) | Environment setup, theme and permission code, automated tests, drafts of the documentation and the plan | `flutter analyze`, `flutter test` (22 tests) |
+| Claude Code (Claude Opus 5.5) | Environment setup, theme and permission code, automated tests, drafts of the documentation and the plan; GitHub Projects backlog and `main` protection with `gh` | `flutter analyze`, `flutter test` (22 tests), review of the Project and the ruleset on GitHub |
 
 Errors found in the generated output and how they were fixed are logged in [README-for-IAs/ESTADO.md](README-for-IAs/ESTADO.md).
 
