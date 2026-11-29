@@ -27,3 +27,6 @@ __pycache__/
 .pytest_cache/
 
 PASOS.md
+
+# ── Android Studio (configuración local) ───────────────────────
+.idea/
