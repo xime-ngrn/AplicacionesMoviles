@@ -1,0 +1,45 @@
+name: Practica07 CI
+
+on:
+  pull_request:
+    paths:
+      - "Practica07/**"
+      - ".github/workflows/practica07.yml"
+  push:
+    branches: [main]
+    paths:
+      - "Practica07/**"
+      - ".github/workflows/practica07.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: practica07-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app:
+    name: Flutter analyze + test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Practica07/app
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.47.2"
+          channel: stable
+          cache: true
+
+      # Paso 2: aquí se copiará lib/firebase_options.example.dart a
+      # lib/firebase_options.dart para compilar sin credenciales reales.
+
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+
+  # Paso 7: jobs "rules" (emulador de Firestore, JDK 21, project demo-*)
+  # y "backend" (pytest con dobles de prueba).

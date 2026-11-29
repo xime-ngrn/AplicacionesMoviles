@@ -1,0 +1,29 @@
+# ── Secretos: nunca al repositorio ─────────────────────────────
+.env
+.env.*
+!.env.example
+# Llave de la cuenta de servicio de Firebase (Admin SDK)
+*-firebase-adminsdk-*.json
+**/service-account*.json
+**/credenciales/
+# Llave APNs y firmas de Apple
+*.p8
+*.p12
+*.mobileprovision
+
+# ── Configuración cliente de Firebase (flutterfire configure) ──
+# Se entrega un archivo de ejemplo; cada quien genera el suyo.
+app/lib/firebase_options.dart
+app/android/app/google-services.json
+app/ios/Runner/GoogleService-Info.plist
+
+# ── Emuladores y herramientas ──────────────────────────────────
+.firebase/
+*-debug.log
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+PASOS.md
